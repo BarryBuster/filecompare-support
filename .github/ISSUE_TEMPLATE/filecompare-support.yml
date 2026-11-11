@@ -1,58 +1,59 @@
-name: Підтримка FileCompare
-description: Повідомити про відтворювану проблему без передавання документів або секретів
+name: Підтримка / Support / Soporte
+description: Проблема без документів чи секретів / Report a problem without documents or secrets / Describe un problema sin documentos ni secretos
 title: "[Підтримка] "
 body:
   - type: markdown
     attributes:
       value: |
-        Звернення та відповіді є публічними. Не додавайте документи, уривки їхнього вмісту, персональні дані, Apple ID, чеки, паролі, ключі або інші секрети.
+        Español: las consultas y respuestas son públicas. No añadas documentos, datos personales, Apple ID, recibos, contraseñas ni claves.
+        Звернення та відповіді є публічними. Issues and replies are public. Do not add documents, personal data, Apple ID, receipts, passwords or keys. Не додавайте документи, уривки їхнього вмісту, персональні дані, Apple ID, чеки, паролі, ключі або інші секрети.
   - type: input
     id: filecompare-version
     attributes:
-      label: Версія FileCompare
-      description: Відкрийте меню FileCompare → Про FileCompare та перепишіть версію.
-      placeholder: 1.0.0 (1)
+      label: Версія FileCompare / FileCompare version / Versión de FileCompare
+      description: Відкрийте FileCompare → Про FileCompare / Open FileCompare → About FileCompare. / Abre FileCompare → Acerca de FileCompare.
+      placeholder: 1.0.8 (83)
     validations:
       required: true
   - type: input
     id: macos-version
     attributes:
-      label: Версія macOS і модель Mac
+      label: Версія macOS і модель Mac / macOS version and Mac model / Versión de macOS y modelo de Mac
       placeholder: macOS 14.7, MacBook Air M2
     validations:
       required: true
   - type: input
     id: formats
     attributes:
-      label: Формати файлів
-      description: Назвіть лише формати, без назв файлів і без їхнього вмісту.
+      label: Формати файлів / File formats / Formatos de archivo
+      description: Лише формати / Formats only, without file names or content. / Solo formatos, sin nombres ni contenido.
       placeholder: DOCX і PDF
     validations:
       required: true
   - type: textarea
     id: steps
     attributes:
-      label: Кроки відтворення
-      description: Опишіть точну послідовність дій.
+      label: Кроки відтворення / Steps to reproduce / Pasos para reproducirlo
+      description: Опишіть кроки / Describe the steps. / Describe los pasos.
     validations:
       required: true
   - type: textarea
     id: actual-result
     attributes:
-      label: Фактичний результат
-      description: Наведіть видимий текст помилки, але не дані з документів.
+      label: Фактичний результат / Actual result / Resultado obtenido
+      description: Текст помилки без даних документа / Error message without document content. / Mensaje de error sin contenido del documento.
     validations:
       required: true
   - type: textarea
     id: expected-result
     attributes:
-      label: Очікуваний результат
+      label: Очікуваний результат / Expected result / Resultado esperado
     validations:
       required: true
   - type: checkboxes
     id: safe-content
     attributes:
-      label: Перевірка безпеки
+      label: Перевірка безпеки / Privacy check / Comprobación de privacidad
       options:
-        - label: Я не додаю документи, їхній вміст, персональні дані, Apple ID, чеки, паролі, ключі або інші секрети.
+        - label: Не додаю документів чи секретів / I am not including documents, their contents, personal data, Apple ID, receipts, passwords or keys. / No incluyo documentos, su contenido, datos personales, Apple ID, recibos, contraseñas ni claves.
           required: true
