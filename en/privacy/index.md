@@ -9,11 +9,13 @@ lang: en
 
 [Back to support](../)
 
-This policy covers FileCompare for the Mac App Store. The app reads only files you explicitly select, locally on your Mac, within the app and its isolated reader process. Originals are unchanged. FileCompare does not create its own document history or save document contents or names for later launches. Contents and names are not sent to the developer.
+This policy covers FileCompare for the Mac App Store. FileCompare processes the files you select on your Mac. When you select two folders to compare, the app also reads files inside those folders. Originals are unchanged. Pair history is off by default. If enabled, FileCompare locally stores names and read-only access bookmarks for the ten most recent pairs, without document contents. Clear or disable history from the files menu. Contents and names are not sent to the developer.
 
 ## What stays on your Mac
 
-FileCompare itself saves only your interface theme choice: system, light or dark. It is stored in a file in the app’s Application Support folder and is not transmitted. No document content is written to this file. This theme choice is separate from the trial record described below. macOS may separately remember window size and position and system file-picker settings in the app’s container.
+FileCompare saves your interface theme choice: system, light or dark. It is stored in a file in the app’s Application Support folder and is not transmitted. No document content is written to this file. This theme choice is separate from the trial record described below. macOS may separately remember window size and position and system file-picker settings in the app’s container.
+
+An HTML report is created only at your request in the location you select. It contains comparison text or images, may contain confidential data, and remains until you delete it. The report is self-contained, without scripts or external network requests.
 
 Text is written to the macOS clipboard only when you explicitly copy it. FileCompare does not clear or control the clipboard. Text can remain after the app closes; if Universal Clipboard is enabled, it may become available on your other devices.
 
@@ -21,7 +23,7 @@ Text is written to the macOS clipboard only when you explicitly copy it. FileCom
 
 Apple handles the trial, purchases and restoration through StoreKit. At launch, the app checks access, loads the product catalog and monitors transaction updates. Product identifiers and types, the original transaction identifier, purchase dates, signing dates and revocation dates are processed locally. FileCompare does not receive your Apple ID or payment details. The developer cannot access this local data.
 
-To protect the 90-day period, this Mac’s Keychain stores the original transaction identifier, the original purchase date and the last observed time. This record is not synced through iCloud or sent to the developer. The app has no button to delete it and does not remove it automatically; it remains until you or the system delete it. Apple processes purchase and payment data separately under its own rules.
+To protect your trial period, this Mac’s Keychain stores the original transaction identifier, the original purchase date and the last observed time. This record is not synced through iCloud or sent to the developer. The app has no button to delete it and does not remove it automatically; it remains until you or the system delete it. Apple processes purchase and payment data separately under its own rules.
 
 ## App data
 
